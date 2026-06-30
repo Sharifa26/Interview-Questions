@@ -1,5 +1,5 @@
-# BITCOT TECHNOLOGY - backend interview questions
-
+# BITCOT TECHNOLOGY - backend interview questions - Technical Interview
+# (24-06-2026)
 
 ## round 1
 
