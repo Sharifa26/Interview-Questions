@@ -12,3 +12,4 @@ This folder contains the interview questions for the companies I have given inte
 | 2026-06-24 | BITCOT-TECHNOLOGY | Technical Interview, Round 1 | Click [here](BITCOT-TECHNOLOGY/Round-1.md)|
 | 2026-06-30 | BITCOT-TECHNOLOGY | Technical Interview, Round 2 | Click [here](BITCOT-TECHNOLOGY/Round-2.md)|
 | 2026-07-07 | BITCOT-TECHNOLOGY | Technical Interview, Round 3 | Click [here](BITCOT-TECHNOLOGY/Round-3.md)|
+| 2026-07-24 | Airtribe | DSA Mock Interview 2 | Click [here](Mock-Interviews/2-mock(24-07-2026).md)|
